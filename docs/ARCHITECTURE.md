@@ -1,6 +1,6 @@
 # Architecture
 
-ASDI is an Agent Skill plus a small, deterministic Python toolkit. The skill
+anti-slop is an Agent Skill plus a small, deterministic Python toolkit. The skill
 files tell a host agent how to reason and when to load references; the toolkit
 makes the machine-checkable parts repeatable and testable.
 
