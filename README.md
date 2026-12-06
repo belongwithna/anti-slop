@@ -157,8 +157,8 @@ Copy the complete repository directory into the skill location supported by your
 
 | Agent | Typical location |
 |---|---|
-| Codex / OpenAI agents | `.agents/skills/anti-slop-design-intelligence/` |
-| Claude Code | `.claude/skills/anti-slop-design-intelligence/` |
+| Codex / OpenAI agents | `.agents/skills/anti-slop` |
+| Claude Code | `.claude/skills/anti-slop` |
 | OpenCode | Configured skills directory or explicit `SKILL.md` loading |
 | Gemini CLI | Configured extension/skill directory or explicit `SKILL.md` loading |
 | Other agents | Any location the agent can access |
