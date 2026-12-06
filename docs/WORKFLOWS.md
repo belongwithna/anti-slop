@@ -1,6 +1,6 @@
 # Workflows
 
-ASDI defines six primary workflows and eight specialised workflows. Selection is
+anti-slop defines six primary workflows and eight specialised workflows. Selection is
 deterministic: trigger phrases score by phrase length, workflows have a small
 priority bonus, and explicit hyphenated workflow ids receive an extra bonus. The
 agent may combine workflows when a request genuinely spans several.
