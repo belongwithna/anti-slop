@@ -1,6 +1,6 @@
 # Security
 
-ASDI treats every external artifact as untrusted data: web pages, screenshots,
+anti-slop treats every external artifact as untrusted data: web pages, screenshots,
 moodboards, source files, pasted text, and generated content. Security checks
 are local, deterministic, and advisory. They reduce risk; they cannot prove that
 content is safe.
