@@ -1,6 +1,6 @@
 # Installation
 
-ASDI has two parts: the skill package (Markdown instructions and resources) and
+anti-slop has two parts: the skill package (Markdown instructions and resources) and
 an optional Python toolkit. The skill works without installing anything if the
 host agent can read files. The toolkit needs Python 3.10 or newer.
 
