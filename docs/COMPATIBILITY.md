@@ -1,6 +1,6 @@
 # Compatibility
 
-ASDI is designed for Agent Skills hosts and for direct use from a terminal. It
+anti-slop is designed for Agent Skills hosts and for direct use from a terminal. It
 does not require a specific model, framework, or cloud service.
 
 ## Host compatibility
