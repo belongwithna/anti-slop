@@ -1,0 +1,14 @@
+[
+  {
+    "scenario": "saas-dashboard",
+    "direction": "Modern gradient hero, three feature cards, testimonials, pricing, FAQ."
+  },
+  {
+    "scenario": "healthcare-triage",
+    "direction": "Modern gradient hero, three feature cards, testimonials, pricing, FAQ."
+  },
+  {
+    "scenario": "creative-agency",
+    "direction": "Modern gradient hero, three feature cards, testimonials, pricing, FAQ."
+  }
+]

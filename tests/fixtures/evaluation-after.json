@@ -1,0 +1,26 @@
+{
+  "subject": { "name": "Acme Ops dashboard (after)", "workflow": "redesign", "platform": "web" },
+  "scores": {
+    "visual_identity": { "score": 4, "evidence": ["Queue-first composition with a distinct typographic scale", "Direction tied to dispatch work"] },
+    "visual_hierarchy": { "score": 4, "evidence": ["Exception count leads the screen", "Primary action is singular and visible"] },
+    "context_relevance": { "score": 5, "evidence": ["Density and scan order match shift-based dispatch work"] },
+    "layout_composition": { "score": 4, "evidence": ["Table for comparison, panels only for exceptions"] },
+    "typography": { "score": 4, "evidence": ["Role-based scale with tabular numerals for counts"] },
+    "usability_accessibility": { "score": 4, "evidence": ["Contrast measured 7.1:1 for body text", "Every control has an accessible name"] },
+    "consistency": { "score": 4, "evidence": ["Three-radius scale applied consistently"] },
+    "interaction_quality": { "score": 3, "evidence": ["Loading and empty states defined", "Reduced-motion path present"] }
+  },
+  "critical_gates": {
+    "primary_task": { "status": "pass", "evidence": "Assignment completes in the table with confirmation" },
+    "readability": { "status": "pass", "evidence": "Body contrast measured at 7.1:1; controls at least 4.5:1" },
+    "keyboard_focus": { "status": "pass", "evidence": "Tab order tested through assignment and filtering" },
+    "accessible_names": { "status": "pass", "evidence": "Icon buttons carry aria-labels" },
+    "mobile_core": { "status": "pass", "evidence": "Table reflows to labelled rows at 390px" },
+    "contrast_state": { "status": "pass", "evidence": "Status uses label, icon, and colour" },
+    "existing_functionality": { "status": "pass", "evidence": "All routes and filters preserved" },
+    "no_fabricated_facts": { "status": "pass", "evidence": "No invented metrics introduced" }
+  },
+  "findings": [],
+  "limitations": ["Screen-reader testing was limited to source inspection"],
+  "evaluated_at": "2026-01-17T10:00:00+00:00"
+}

@@ -1,0 +1,61 @@
+{
+  "name": "Acme Ops",
+  "colors": {
+    "brand": { "primary": "#0f766e", "on-primary": "#ffffff" },
+    "neutral": {
+      "background": "#ffffff",
+      "surface": "#f5f5f4",
+      "text": "#1c1917",
+      "text-muted": "#57534e",
+      "border": "#d6d3d1"
+    },
+    "focus": "#0f766e",
+    "danger": "#b91c1c"
+  },
+  "typography": {
+    "families": {
+      "sans": "Inter, system-ui, sans-serif",
+      "mono": "ui-monospace, SFMono-Regular, monospace"
+    },
+    "scale": [
+      { "name": "caption", "size": "0.75rem", "line_height": "1.4", "weight": 500, "family": "sans" },
+      { "name": "body", "size": "1rem", "line_height": "1.5", "weight": 400, "family": "sans" },
+      { "name": "h2", "size": "1.5rem", "line_height": "1.25", "weight": 600, "family": "sans" },
+      { "name": "h1", "size": "2rem", "line_height": "1.15", "weight": 700, "family": "sans" }
+    ]
+  },
+  "spacing": { "base": 4, "steps": [0, 1, 2, 3, 4, 6, 8, 12, 16, 24] },
+  "radius": { "sm": "4px", "md": "8px", "lg": "12px" },
+  "borders": { "width": { "hairline": "1px", "strong": "2px" }, "style": "solid" },
+  "shadows": {
+    "sm": "0 1px 2px rgb(0 0 0 / 0.06)",
+    "md": "0 4px 12px rgb(0 0 0 / 0.08)"
+  },
+  "motion": {
+    "duration": { "fast": "120ms", "normal": "200ms" },
+    "easing": { "standard": "cubic-bezier(0.2, 0, 0, 1)" },
+    "reduced_motion": true
+  },
+  "breakpoints": { "sm": "640px", "md": "768px", "lg": "1024px", "xl": "1280px" },
+  "components": {
+    "button": {
+      "variants": ["primary", "secondary", "ghost", "danger"],
+      "states": ["default", "hover", "focus-visible", "active", "disabled", "loading"]
+    },
+    "field": {
+      "variants": ["text", "select", "textarea"],
+      "states": ["default", "focus", "filled", "error", "disabled", "readonly"]
+    }
+  },
+  "accessibility": {
+    "requirements": [
+      "Visible focus ring on every interactive element",
+      "Text contrast at least 4.5:1; large text at least 3:1",
+      "Touch targets at least 44x44 CSS px on mobile",
+      "Reduced-motion path removes non-essential animation"
+    ],
+    "contrast_pairs": [
+      { "name": "muted text on surface", "foreground": "neutral-text-muted", "background": "neutral-surface" }
+    ]
+  }
+}

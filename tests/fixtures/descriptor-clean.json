@@ -1,0 +1,27 @@
+{
+  "name": "Dispatch console",
+  "platform": "web",
+  "product_type": "operations",
+  "context": { "product_type": "operations", "platform": "web", "is_marketing": false },
+  "sections": [
+    { "id": "board", "type": "table", "heading": "Unassigned jobs" },
+    { "id": "filters", "type": "form", "heading": "Filter the board" }
+  ],
+  "components": [
+    { "id": "assign", "type": "button", "label": "Assign" },
+    { "id": "apply", "type": "button", "label": "Apply filters" }
+  ],
+  "copy": [
+    "Six crews are active. Two jobs are waiting for a qualified technician.",
+    "Dispatch data refreshes every 60 seconds."
+  ],
+  "tokens": {
+    "colors": {
+      "contrast_pairs": [
+        { "name": "body text", "foreground": "#1c1917", "background": "#ffffff" }
+      ]
+    },
+    "typography": { "heading_font": "IBM Plex Sans", "body_font": "IBM Plex Sans" },
+    "radii": ["4px", "8px"]
+  }
+}

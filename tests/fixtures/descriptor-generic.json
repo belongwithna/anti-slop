@@ -1,0 +1,37 @@
+{
+  "name": "Generic SaaS landing",
+  "platform": "web",
+  "product_type": "saas",
+  "context": { "product_type": "saas", "platform": "web", "is_marketing": true },
+  "sections": [
+    { "id": "hero", "type": "hero", "heading": "Unlock your potential", "props": { "gradient": true } },
+    { "id": "features", "type": "features", "heading": "Everything you need", "items": 3 },
+    { "id": "logos", "type": "logos", "heading": "Trusted by leading teams" },
+    { "id": "testimonials", "type": "testimonials", "heading": "Loved by customers" },
+    { "id": "pricing", "type": "pricing", "heading": "Pricing" },
+    { "id": "faq", "type": "faq", "heading": "FAQ" }
+  ],
+  "components": [
+    { "id": "cta", "type": "button", "label": "Get started", "props": { "pill": true, "gradient": true } },
+    { "id": "secondary", "type": "button", "label": "Learn more", "props": { "pill": true } },
+    { "id": "ghost", "type": "button", "label": "Docs", "props": { "pill": true } },
+    { "id": "chip", "type": "button", "label": "New", "props": { "pill": true } },
+    { "id": "blob", "type": "decoration" },
+    { "id": "glow", "type": "glow" }
+  ],
+  "copy": [
+    "Take your business to the next level with our seamless platform.",
+    "99.9% uptime and 10x faster workflows.",
+    "Feature one. Feature two. Feature three."
+  ],
+  "tokens": {
+    "colors": {
+      "contrast_pairs": [
+        { "name": "body text", "foreground": "#8a8a8a", "background": "#ffffff" },
+        { "name": "primary button", "foreground": "#ffffff", "background": "#fbbf24" }
+      ]
+    },
+    "typography": { "heading_font": "Inter", "body_font": "Inter" },
+    "radii": ["4px", "6px", "8px", "10px", "12px", "16px"]
+  }
+}

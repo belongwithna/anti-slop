@@ -1,0 +1,15 @@
+[
+  { "path": "context.product_type", "value": "logistics operations", "evidence_type": "stated", "source_id": "brief" },
+  { "path": "context.platform", "value": "web", "evidence_type": "stated", "source_id": "brief" },
+  { "path": "identity.mood", "value": ["calm", "operational", "precise"], "evidence_type": "observed", "source_id": "shot-1" },
+  { "path": "typography.heading_role", "value": "compact grotesque with tight tracking", "evidence_type": "observed", "source_id": "shot-1" },
+  { "path": "typography.body_role", "value": "neutral sans for dense tabular text", "evidence_type": "observed", "source_id": "shot-1" },
+  { "path": "typography.density", "value": "high", "evidence_type": "observed", "source_id": "shot-1" },
+  { "path": "layout.composition", "value": "persistent left rail with a single dominant work area", "evidence_type": "observed", "source_id": "shot-1" },
+  { "path": "layout.grid", "value": "fluid work area with a fixed 240px rail", "evidence_type": "inferred", "source_id": "shot-1" },
+  { "path": "color.background_roles", "value": ["warm off-white canvas", "slightly darker rail"], "evidence_type": "observed", "source_id": "shot-1" },
+  { "path": "color.accent_roles", "value": ["single saturated accent for active state"], "evidence_type": "observed", "source_id": "shot-1" },
+  { "path": "components.navigation", "value": "labelled icon rail with a visible active indicator", "evidence_type": "observed", "source_id": "shot-1" },
+  { "path": "interaction.observed_patterns", "value": ["row selection reveals a contextual action bar"], "evidence_type": "observed", "source_id": "shot-1" },
+  { "path": "responsive.evidence", "value": "unknown", "evidence_type": "inferred", "source_id": "shot-1" }
+]

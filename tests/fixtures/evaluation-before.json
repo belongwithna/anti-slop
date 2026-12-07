@@ -1,0 +1,28 @@
+{
+  "subject": { "name": "Acme Ops dashboard (before)", "workflow": "audit", "platform": "web" },
+  "scores": {
+    "visual_identity": { "score": 2, "evidence": ["Template card grid with gradient hero", "No product-specific visual idea"] },
+    "visual_hierarchy": { "score": 2, "evidence": ["All panels have equal visual weight", "No primary action visible"] },
+    "context_relevance": { "score": 2, "evidence": ["Marketing composition on an operations screen"] },
+    "layout_composition": { "score": 2, "evidence": ["Three equal card columns regardless of content"] },
+    "typography": { "score": 3, "evidence": ["Single sans-serif with two sizes", "Body text readable"] },
+    "usability_accessibility": { "score": 1, "evidence": ["Body text contrast 2.9:1", "Icon-only buttons lack names"] },
+    "consistency": { "score": 3, "evidence": ["Spacing mostly regular", "Six different radii"] },
+    "interaction_quality": { "score": 2, "evidence": ["Hover states only", "No loading or empty states"] }
+  },
+  "critical_gates": {
+    "primary_task": { "status": "pass", "evidence": "Jobs can be assigned through the visible table" },
+    "readability": { "status": "fail", "evidence": "Body text contrast measured at 2.9:1 on white" },
+    "keyboard_focus": { "status": "not-verified", "evidence": "" },
+    "accessible_names": { "status": "fail", "evidence": "Three icon-only buttons have no aria-label" },
+    "mobile_core": { "status": "not-verified", "evidence": "" },
+    "contrast_state": { "status": "fail", "evidence": "Status dots rely on colour alone" },
+    "existing_functionality": { "status": "pass", "evidence": "All existing routes remain reachable" },
+    "no_fabricated_facts": { "status": "pass", "evidence": "All metrics are sourced from the live queue" }
+  },
+  "findings": [
+    { "rule": "AS-016", "severity": "critical", "title": "Text contrast below WCAG AA" }
+  ],
+  "limitations": ["No rendered screenshots were available", "Keyboard testing was not performed"],
+  "evaluated_at": "2026-01-10T10:00:00+00:00"
+}

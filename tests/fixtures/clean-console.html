@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Northwind — field service scheduling</title>
+</head>
+<body>
+  <header>
+    <nav aria-label="Primary">
+      <a href="/schedule">Schedule</a>
+      <a href="/crews">Crews</a>
+      <a href="/reports">Reports</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Today's dispatch board</h1>
+    <p>Six crews are active. Two jobs are waiting for a qualified technician.</p>
+    <section aria-labelledby="queue-heading">
+      <h2 id="queue-heading">Unassigned jobs</h2>
+      <table>
+        <caption>Jobs awaiting assignment, oldest first</caption>
+        <thead>
+          <tr><th scope="col">Job</th><th scope="col">Site</th><th scope="col">Window</th><th scope="col">Action</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Boiler inspection</td>
+            <td>Riverside Court</td>
+            <td>09:00–11:00</td>
+            <td><button type="button">Assign</button></td>
+          </tr>
+          <tr>
+            <td>Ventilation repair</td>
+            <td>Oakfield School</td>
+            <td>13:00–15:00</td>
+            <td><button type="button">Assign</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    <section aria-labelledby="filter-heading">
+      <h2 id="filter-heading">Filter the board</h2>
+      <form>
+        <label for="crew-filter">Crew</label>
+        <select id="crew-filter" name="crew">
+          <option value="">All crews</option>
+          <option value="north">North</option>
+        </select>
+        <label for="search">Search jobs</label>
+        <input id="search" name="search" type="search">
+        <button type="submit">Apply filters</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>Dispatch data refreshes every 60 seconds.</p>
+  </footer>
+</body>
+</html>

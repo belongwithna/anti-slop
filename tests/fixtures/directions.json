@@ -1,0 +1,32 @@
+[
+  {
+    "scenario": "saas-dashboard",
+    "direction": {
+      "concept": "Exception-first dispatch board: a single ranked queue dominates the viewport, with threshold markers and shift context.",
+      "typography": "Compact grotesque with tabular figures for counts; one display size for the breach total.",
+      "color": "Warm neutral canvas, ink text, one saturated alert accent reserved for SLA breaches.",
+      "layout": "Persistent filter rail, one wide table, side drawer for assignment detail.",
+      "motion": "Row state transitions only; no entrance animation."
+    }
+  },
+  {
+    "scenario": "ecommerce-storefront",
+    "direction": {
+      "concept": "Material-led catalogue: large photographs of joinery details, editorial captions about timber and lead time.",
+      "typography": "High-contrast serif display paired with a quiet humanist sans for specifications.",
+      "color": "Paper, clay, and deep green sampled from the workshop palette.",
+      "layout": "Alternating full-bleed image and narrow specification column; no product grid.",
+      "motion": "Slow crossfades between material close-ups, disabled under reduced motion."
+    }
+  },
+  {
+    "scenario": "mobile-banking",
+    "direction": {
+      "concept": "Receipt-first transfer: amount and destination are confirmed in a receipt-like sheet before commit.",
+      "typography": "Humanist sans with tabular monetary figures and explicit currency symbols.",
+      "color": "Deep navy surfaces, paper-white receipt card, single teal confirmation accent.",
+      "layout": "Single column, thumb-reachable primary action, persistent balance context.",
+      "motion": "Sheet elevation on confirmation; instant state change for errors."
+    }
+  }
+]
