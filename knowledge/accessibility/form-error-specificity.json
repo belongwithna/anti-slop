@@ -1,0 +1,32 @@
+{
+  "id": "form-error-specificity",
+  "title": "Specific form errors",
+  "category": "accessibility",
+  "statement": "Form errors should identify the field, explain the problem, and say how to fix it, and should be announced programmatically.",
+  "rationale": "Specific, announced errors let users recover without guessing.",
+  "guidance": [
+    "Place the message near the field and connect it with aria-describedby.",
+    "Summarise errors at the top for long forms and link to fields.",
+    "Preserve entered values after a failed submission."
+  ],
+  "anti_patterns": [
+    "A single 'Invalid input' message for the whole form.",
+    "Errors shown only by a red border."
+  ],
+  "tags": [
+    "forms",
+    "errors",
+    "validation"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "3e1ca08684bc658ccfe7bac0092c8ce74e705f9931ca6fac277afb7ec9f09e08"
+}

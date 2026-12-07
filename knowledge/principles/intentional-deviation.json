@@ -1,0 +1,32 @@
+{
+  "id": "intentional-deviation",
+  "title": "Intentional deviation",
+  "category": "principles",
+  "statement": "A familiar convention may be broken only when the deviation serves a named user need and the cost is understood.",
+  "rationale": "Originality is only useful when it improves comprehension, speed, trust, or delight.",
+  "guidance": [
+    "Name the convention, the reason to break it, and the user benefit.",
+    "Preserve predictable behaviour for destructive or frequent actions.",
+    "Test the deviation with keyboard, touch, and assistive-technology users."
+  ],
+  "anti_patterns": [
+    "Novel navigation with no discoverable benefit.",
+    "Unusual controls used to appear original while slowing routine tasks."
+  ],
+  "tags": [
+    "conventions",
+    "usability",
+    "originality"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "a484c2dc106f80da6ba70d0c283b60077560b2d9d96cab529ea697fed9677b85"
+}

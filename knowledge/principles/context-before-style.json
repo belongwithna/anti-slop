@@ -1,0 +1,32 @@
+{
+  "id": "context-before-style",
+  "title": "Context before style",
+  "category": "principles",
+  "statement": "A visual direction is justified by the product, audience, task, platform, and constraints, not by a style label chosen in advance.",
+  "rationale": "Style-led briefs produce interchangeable results and hide missing product reasoning.",
+  "guidance": [
+    "State the product, primary task, audience, and platform before proposing visual choices.",
+    "Explain why the direction fits those constraints; reject directions that only look current.",
+    "When context is missing, ask one blocking question or state a clearly labelled assumption."
+  ],
+  "anti_patterns": [
+    "Choosing 'glassmorphism' or 'brutalism' before knowing the product.",
+    "Justifying a layout because a gallery or competitor used it."
+  ],
+  "tags": [
+    "context",
+    "direction",
+    "process"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "2bba13bcf1bdac6b5966f792861d9ba6e8b5f032841315429249182ef59fe5e1"
+}

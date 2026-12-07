@@ -1,0 +1,38 @@
+{
+  "id": "healthcare-clarity-safety",
+  "title": "Healthcare clarity and safety",
+  "category": "industries",
+  "statement": "Clinical interfaces should prioritise unambiguous labels, safe defaults, and error prevention over visual novelty.",
+  "rationale": "Errors in clinical contexts can cause direct harm.",
+  "guidance": [
+    "Use plain language and units with every value.",
+    "Make destructive or irreversible actions explicit and confirmed.",
+    "Avoid colour-only status and ambiguous abbreviations."
+  ],
+  "anti_patterns": [
+    "Trendy low-contrast styling in clinical workflows.",
+    "Ambiguous units or unlabelled ranges."
+  ],
+  "tags": [
+    "healthcare",
+    "safety",
+    "forms"
+  ],
+  "confidence": "medium",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "applies_to": {
+    "product_types": [
+      "healthcare",
+      "medical"
+    ]
+  },
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "4d6117139df7a77ae8444be7a6fcce973b99928bb496d5ded65f6c7d26b4db75"
+}

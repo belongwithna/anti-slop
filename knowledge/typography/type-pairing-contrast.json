@@ -1,0 +1,32 @@
+{
+  "id": "type-pairing-contrast",
+  "title": "Type pairing through contrast",
+  "category": "typography",
+  "statement": "When pairing typefaces, choose a clear contrast in role or texture rather than two near-identical sans-serifs.",
+  "rationale": "Near-duplicate pairings add cost without adding hierarchy.",
+  "guidance": [
+    "Pair by role: display versus text, or humanist versus grotesque.",
+    "Keep body text optimised for reading, not for display.",
+    "Verify licensing and loading cost before adopting a second family."
+  ],
+  "anti_patterns": [
+    "Two neutral sans-serifs that read as an accident.",
+    "A decorative display face used for long body copy."
+  ],
+  "tags": [
+    "pairing",
+    "identity",
+    "hierarchy"
+  ],
+  "confidence": "medium",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "a521fcac930566c52217a9f19c1acad59bb9a08c4c68a499d37e7110103cb10c"
+}

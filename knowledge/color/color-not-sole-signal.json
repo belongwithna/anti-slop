@@ -1,0 +1,32 @@
+{
+  "id": "color-not-sole-signal",
+  "title": "Colour is never the only signal",
+  "category": "color",
+  "statement": "State, errors, and categories must be conveyed with text, iconography, shape, or position in addition to colour.",
+  "rationale": "Colour-vision deficiency and monochrome displays are common.",
+  "guidance": [
+    "Pair status colour with a label or icon.",
+    "Use patterns or labels in charts, not colour alone.",
+    "Check the interface in greyscale."
+  ],
+  "anti_patterns": [
+    "Red border as the only error indicator.",
+    "Green and red dots with no labels in a status list."
+  ],
+  "tags": [
+    "accessibility",
+    "state",
+    "colour-vision"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "d9055987a79c20c201f4219d338ad0e35375ff9ca790c0b49a78c15dd03d502c"
+}

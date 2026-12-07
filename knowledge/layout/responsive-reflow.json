@@ -1,0 +1,38 @@
+{
+  "id": "responsive-reflow",
+  "title": "Responsive reflow, not shrinkage",
+  "category": "layout",
+  "statement": "Small screens require re-composition and changed interaction, not a mechanically scaled-down desktop layout.",
+  "rationale": "Scaling preserves layout but not usability.",
+  "guidance": [
+    "Reorder content by task priority at narrow widths.",
+    "Replace hover-dependent actions with visible or touch-accessible controls.",
+    "Test long content, keyboard, zoom, and orientation changes."
+  ],
+  "anti_patterns": [
+    "A desktop sidebar compressed into unreadable icons.",
+    "Horizontal scrolling data tables with no mobile alternative."
+  ],
+  "tags": [
+    "responsive",
+    "mobile",
+    "layout"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "applies_to": {
+    "platforms": [
+      "web",
+      "multi-platform"
+    ]
+  },
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "d40512f3194597fbabef88f65cf9edb67e2878af7988de120b40f9a3c9d0d7c8"
+}

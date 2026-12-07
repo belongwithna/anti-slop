@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://asdi.local/schema/project-profile.schema.json",
+  "title": "ASDI Project Design Profile",
+  "type": "object",
+  "required": ["schema_version", "project", "constraints", "created", "updated"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string" },
+    "project": {
+      "type": "object",
+      "required": ["id", "name"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,63}$" },
+        "name": { "type": "string", "minLength": 1 },
+        "description": { "type": "string" },
+        "product_type": { "type": "string" },
+        "platforms": { "type": "array", "items": { "enum": ["web", "mobile", "desktop", "multi-platform"] } },
+        "audience": { "type": "string" },
+        "brand_personality": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "constraints": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "framework": { "type": "string" },
+        "accessibility": { "enum": ["strict", "standard", "unspecified"] },
+        "performance": { "type": "string" },
+        "content": { "type": "string" },
+        "technical": { "type": "array", "items": { "type": "string" } },
+        "brand_rules": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "dna": {
+      "type": ["object", "null"],
+      "additionalProperties": true,
+      "properties": {
+        "summary": { "type": "string" },
+        "profile_path": { "type": "string" },
+        "confidence": { "enum": ["low", "medium", "high"] }
+      }
+    },
+    "references": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "approved": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "title"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "type": "string" },
+              "title": { "type": "string" },
+              "source": { "type": "string" },
+              "why": { "type": "string" },
+              "permission": { "enum": ["owned", "licensed", "permission-granted", "unknown"] }
+            }
+          }
+        },
+        "rejected": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "title", "reason"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "type": "string" },
+              "title": { "type": "string" },
+              "reason": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "tokens": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "spec_path": { "type": "string" },
+        "token_count": { "type": "integer", "minimum": 0 },
+        "notes": { "type": "string" }
+      }
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "date", "decision"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string" },
+          "date": { "type": "string" },
+          "decision": { "type": "string" },
+          "rationale": { "type": "string" },
+          "alternatives": { "type": "array", "items": { "type": "string" } },
+          "status": { "enum": ["proposed", "accepted", "superseded"] },
+          "supersedes": { "type": "string" }
+        }
+      }
+    },
+    "open_questions": { "type": "array", "items": { "type": "string" } },
+    "privacy": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "contains_private_material": { "type": "boolean" },
+        "sharing_allowed": { "type": "boolean" }
+      }
+    },
+    "created": { "type": "string" },
+    "updated": { "type": "string" }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "one-organising-idea",
+  "title": "One organising idea",
+  "category": "principles",
+  "statement": "A distinctive interface is usually built around one coherent organising idea rather than a collection of unrelated stylistic gestures.",
+  "rationale": "Coherence reads as intent; accumulation reads as indecision.",
+  "guidance": [
+    "Write the organising idea in one sentence before designing screens.",
+    "Derive layout, type, and motion decisions from that idea.",
+    "Remove elements that do not support it."
+  ],
+  "anti_patterns": [
+    "Mixing editorial typography, glass cards, brutalist borders, and playful motion without a connecting logic.",
+    "Each page using a different visual metaphor."
+  ],
+  "tags": [
+    "direction",
+    "coherence",
+    "originality"
+  ],
+  "confidence": "medium",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "e4123469e068547559ade4ee9c82bd9790c0d608b38417c4652bbcd87346e6e6"
+}

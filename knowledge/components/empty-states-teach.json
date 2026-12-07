@@ -1,0 +1,32 @@
+{
+  "id": "empty-states-teach",
+  "title": "Empty states teach",
+  "category": "components",
+  "statement": "Empty states should explain what belongs here, why it is empty, and the next useful action.",
+  "rationale": "Empty states are common and are often the first screen a user sees.",
+  "guidance": [
+    "Distinguish first-use, cleared, filtered, and error emptiness.",
+    "Offer the primary next action.",
+    "Avoid decorative illustrations that replace explanation."
+  ],
+  "anti_patterns": [
+    "A blank panel with no guidance.",
+    "The same empty message for 'no data yet' and 'no results for this filter'."
+  ],
+  "tags": [
+    "empty-state",
+    "onboarding",
+    "feedback"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "2511dfffa685db9cfcd90de5a016b4693779f10a7439bce33141203a1c2223b5"
+}

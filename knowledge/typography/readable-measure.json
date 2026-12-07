@@ -1,0 +1,32 @@
+{
+  "id": "readable-measure",
+  "title": "Readable measure",
+  "category": "typography",
+  "statement": "Body text should sit at roughly 45 to 75 characters per line, with shorter measures for narrow columns and captions.",
+  "rationale": "Line length strongly affects reading speed and fatigue.",
+  "guidance": [
+    "Constrain prose containers rather than stretching text to full width.",
+    "Use a slightly larger line height as measure increases.",
+    "Test with long words, localisation, and user font scaling."
+  ],
+  "anti_patterns": [
+    "Full-width paragraphs on wide desktop screens.",
+    "Very narrow columns that force frequent hyphenation."
+  ],
+  "tags": [
+    "readability",
+    "line-length",
+    "body"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "a0c6771ae77b28c69647c3be0735669fd8adc3e3bbede14300e5ac3f601c7682"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "keyboard-operable",
+  "title": "Keyboard operable",
+  "category": "accessibility",
+  "statement": "All functionality must be operable with a keyboard, including custom widgets, menus, dialogs, and drag interactions.",
+  "rationale": "Keyboard operation is required by WCAG and essential for many users.",
+  "guidance": [
+    "Prefer native elements that already handle keyboard behaviour.",
+    "Implement expected key patterns for custom widgets.",
+    "Test the complete primary task using only the keyboard."
+  ],
+  "anti_patterns": [
+    "Clickable divs with no key handling.",
+    "Menus that cannot be dismissed with Escape."
+  ],
+  "tags": [
+    "keyboard",
+    "wcag",
+    "controls"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "dfc0ac52be0c177420881176a5038ac4510e7fc49e2783aa5409732e7ccfcc5c"
+}

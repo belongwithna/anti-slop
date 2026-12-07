@@ -1,0 +1,32 @@
+{
+  "id": "asymmetry-with-purpose",
+  "title": "Asymmetry with purpose",
+  "category": "layout",
+  "statement": "Asymmetric composition can create hierarchy and character, but only when the imbalance communicates priority or narrative.",
+  "rationale": "Asymmetry is a hierarchy device; without purpose it becomes noise.",
+  "guidance": [
+    "Anchor asymmetry to a dominant element or reading path.",
+    "Keep alignment relationships legible across breakpoints.",
+    "Avoid asymmetry that makes controls hard to find."
+  ],
+  "anti_patterns": [
+    "Random offset cards with no reading order.",
+    "Asymmetric layouts that collapse into unpredictable stacking on mobile."
+  ],
+  "tags": [
+    "asymmetry",
+    "composition",
+    "editorial"
+  ],
+  "confidence": "medium",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "a3eda99b30e1a3c02d38be4035a7725c00d8edc50accdd4859f7971e2a2f9a46"
+}

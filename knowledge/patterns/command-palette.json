@@ -1,0 +1,32 @@
+{
+  "id": "command-palette",
+  "title": "Command palette",
+  "category": "patterns",
+  "statement": "A command palette can accelerate expert workflows when actions are discoverable, searchable, and equivalent to visible controls.",
+  "rationale": "Palettes help experts but must not create hidden functionality.",
+  "guidance": [
+    "Index real actions with clear labels and synonyms.",
+    "Show shortcuts and recent items.",
+    "Keep every palette action available through the visible UI."
+  ],
+  "anti_patterns": [
+    "A palette that is the only way to reach core features.",
+    "Unlabeled commands with no searchable synonyms."
+  ],
+  "tags": [
+    "navigation",
+    "keyboard",
+    "power-users"
+  ],
+  "confidence": "medium",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "abfce14788f95dcad42d5653db3ff1916e44bfe34207741a4c0042473dc13e83"
+}

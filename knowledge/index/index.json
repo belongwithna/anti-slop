@@ -1,0 +1,743 @@
+{
+  "schema_version": "2.0",
+  "generated": "2026-12-07T00:23:32+00:00",
+  "counts": {
+    "total": 40,
+    "active": 40,
+    "deprecated": 0,
+    "by_category": {
+      "accessibility": 5,
+      "color": 4,
+      "components": 4,
+      "industries": 3,
+      "interaction": 4,
+      "layout": 4,
+      "patterns": 4,
+      "platforms": 3,
+      "principles": 5,
+      "typography": 4
+    }
+  },
+  "tags": {
+    "accessibility": 5,
+    "actions": 1,
+    "analytics": 1,
+    "aria": 1,
+    "asymmetry": 1,
+    "async": 1,
+    "body": 1,
+    "buttons": 1,
+    "cards": 1,
+    "coherence": 1,
+    "colour-vision": 1,
+    "complexity": 1,
+    "components": 1,
+    "composition": 3,
+    "context": 2,
+    "contrast": 1,
+    "controls": 1,
+    "conventions": 1,
+    "dark-mode": 1,
+    "dashboard": 1,
+    "data": 4,
+    "density": 2,
+    "desktop": 1,
+    "dialogs": 1,
+    "direction": 2,
+    "editorial": 1,
+    "elevation": 1,
+    "empty-state": 1,
+    "ergonomics": 1,
+    "errors": 1,
+    "feedback": 5,
+    "fintech": 1,
+    "focus": 2,
+    "forms": 4,
+    "grid": 1,
+    "grouping": 1,
+    "healthcare": 1,
+    "hierarchy": 4,
+    "html": 1,
+    "identity": 1,
+    "keyboard": 4,
+    "labels": 1,
+    "layout": 2,
+    "line-length": 1,
+    "loading": 1,
+    "media-query": 1,
+    "mobile": 3,
+    "motion": 2,
+    "navigation": 2,
+    "numbers": 1,
+    "onboarding": 1,
+    "originality": 2,
+    "overlays": 1,
+    "pairing": 1,
+    "performance": 2,
+    "power-users": 1,
+    "process": 2,
+    "quality": 1,
+    "readability": 1,
+    "responsive": 1,
+    "rhythm": 1,
+    "safety": 1,
+    "scale": 1,
+    "screen-reader": 1,
+    "semantics": 2,
+    "settings": 1,
+    "spacing": 1,
+    "state": 1,
+    "states": 1,
+    "structure": 1,
+    "tables": 2,
+    "theming": 2,
+    "tokens": 2,
+    "touch": 1,
+    "trust": 2,
+    "usability": 1,
+    "validation": 2,
+    "wcag": 3
+  },
+  "entries": [
+    {
+      "id": "accessible-names",
+      "title": "Accessible names",
+      "category": "accessibility",
+      "tags": [
+        "aria",
+        "labels",
+        "screen-reader"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "c6c880d0d21270a94fc78cc477cd8942239269a8ebb8d3596e46875ef65ebf37",
+      "path": "accessibility/accessible-names.json"
+    },
+    {
+      "id": "asymmetry-with-purpose",
+      "title": "Asymmetry with purpose",
+      "category": "layout",
+      "tags": [
+        "asymmetry",
+        "composition",
+        "editorial"
+      ],
+      "confidence": "medium",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "a3eda99b30e1a3c02d38be4035a7725c00d8edc50accdd4859f7971e2a2f9a46",
+      "path": "layout/asymmetry-with-purpose.json"
+    },
+    {
+      "id": "button-hierarchy",
+      "title": "Button hierarchy",
+      "category": "components",
+      "tags": [
+        "buttons",
+        "hierarchy",
+        "actions"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "d1e5029e04023c7b5d38dccc0234e2d4aec08a66b1e82aaa1a3d15d6305dfbfb",
+      "path": "components/button-hierarchy.json"
+    },
+    {
+      "id": "color-not-sole-signal",
+      "title": "Colour is never the only signal",
+      "category": "color",
+      "tags": [
+        "accessibility",
+        "state",
+        "colour-vision"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "d9055987a79c20c201f4219d338ad0e35375ff9ca790c0b49a78c15dd03d502c",
+      "path": "color/color-not-sole-signal.json"
+    },
+    {
+      "id": "command-palette",
+      "title": "Command palette",
+      "category": "patterns",
+      "tags": [
+        "navigation",
+        "keyboard",
+        "power-users"
+      ],
+      "confidence": "medium",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "abfce14788f95dcad42d5653db3ff1916e44bfe34207741a4c0042473dc13e83",
+      "path": "patterns/command-palette.json"
+    },
+    {
+      "id": "context-before-style",
+      "title": "Context before style",
+      "category": "principles",
+      "tags": [
+        "context",
+        "direction",
+        "process"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "2bba13bcf1bdac6b5966f792861d9ba6e8b5f032841315429249182ef59fe5e1",
+      "path": "principles/context-before-style.json"
+    },
+    {
+      "id": "contrast-minimums",
+      "title": "Contrast minimums",
+      "category": "color",
+      "tags": [
+        "contrast",
+        "wcag",
+        "accessibility"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "ee2e7e918c62152f4c83a91d809fc33d16b2fec7054239788f22c906c380fab4",
+      "path": "color/contrast-minimums.json"
+    },
+    {
+      "id": "dark-mode-elevation",
+      "title": "Dark-mode elevation",
+      "category": "color",
+      "tags": [
+        "dark-mode",
+        "elevation",
+        "theming"
+      ],
+      "confidence": "medium",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "24c65e98727d0ec8768a86ec6b340b8e7a9ffe48019ff868fe3db21ec5ed4a45",
+      "path": "color/dark-mode-elevation.json"
+    },
+    {
+      "id": "dashboard-scan-patterns",
+      "title": "Dashboard scan patterns",
+      "category": "industries",
+      "tags": [
+        "dashboard",
+        "analytics",
+        "data"
+      ],
+      "confidence": "medium",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "4cdf42403fa15bebce2a7b3d834b626a9ef819e8705d13953c09da923fbf8d80",
+      "path": "industries/dashboard-scan-patterns.json"
+    },
+    {
+      "id": "density-matches-task",
+      "title": "Density matches the task",
+      "category": "principles",
+      "tags": [
+        "density",
+        "context",
+        "layout"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "79a374edf176358723403dfd6ad64cd277c0246ce0be048c28c6fc681a05651b",
+      "path": "principles/density-matches-task.json"
+    },
+    {
+      "id": "desktop-keyboard-density",
+      "title": "Desktop keyboard and density",
+      "category": "platforms",
+      "tags": [
+        "desktop",
+        "keyboard",
+        "density"
+      ],
+      "confidence": "medium",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "9696b2a7fdf1594a05e9ead1332a2667ffb213165aabaae4d9c866718891eed5",
+      "path": "platforms/desktop-keyboard-density.json"
+    },
+    {
+      "id": "empty-states-teach",
+      "title": "Empty states teach",
+      "category": "components",
+      "tags": [
+        "empty-state",
+        "onboarding",
+        "feedback"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "2511dfffa685db9cfcd90de5a016b4693779f10a7439bce33141203a1c2223b5",
+      "path": "components/empty-states-teach.json"
+    },
+    {
+      "id": "feedback-honesty",
+      "title": "Honest feedback",
+      "category": "interaction",
+      "tags": [
+        "feedback",
+        "trust",
+        "async"
+      ],
+      "confidence": "medium",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "a3c2e1885d1364ab11130330ac869eb86e7091ad6aa3871707fac6ece0d1c9da",
+      "path": "interaction/feedback-honesty.json"
+    },
+    {
+      "id": "fintech-trust-density",
+      "title": "Fintech trust and density",
+      "category": "industries",
+      "tags": [
+        "fintech",
+        "trust",
+        "data"
+      ],
+      "confidence": "medium",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "1dd7851cd641043faf035ba2e5a0c9a8c2ad7b5575e82257c93837803ba149e1",
+      "path": "industries/fintech-trust-density.json"
+    },
+    {
+      "id": "focus-visible",
+      "title": "Visible focus",
+      "category": "interaction",
+      "tags": [
+        "focus",
+        "keyboard",
+        "accessibility"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "761c48a17740d2b37f97b0a910eaf261efb2b06c74ce9e29a368e5e861b40e0b",
+      "path": "interaction/focus-visible.json"
+    },
+    {
+      "id": "form-error-specificity",
+      "title": "Specific form errors",
+      "category": "accessibility",
+      "tags": [
+        "forms",
+        "errors",
+        "validation"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "3e1ca08684bc658ccfe7bac0092c8ce74e705f9931ca6fac277afb7ec9f09e08",
+      "path": "accessibility/form-error-specificity.json"
+    },
+    {
+      "id": "grid-follows-content",
+      "title": "Grid follows content",
+      "category": "layout",
+      "tags": [
+        "grid",
+        "composition",
+        "structure"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "94aab0819418184ed5445009412df77b0209fb0ff7ae730402de04bc240789ab",
+      "path": "layout/grid-follows-content.json"
+    },
+    {
+      "id": "healthcare-clarity-safety",
+      "title": "Healthcare clarity and safety",
+      "category": "industries",
+      "tags": [
+        "healthcare",
+        "safety",
+        "forms"
+      ],
+      "confidence": "medium",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "4d6117139df7a77ae8444be7a6fcce973b99928bb496d5ded65f6c7d26b4db75",
+      "path": "industries/healthcare-clarity-safety.json"
+    },
+    {
+      "id": "hierarchy-before-decoration",
+      "title": "Hierarchy before decoration",
+      "category": "principles",
+      "tags": [
+        "hierarchy",
+        "composition",
+        "process"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "b96caa76cd2fe9c6a65e34fecc0a1a78501ac735b796afc8438631ae4e298941",
+      "path": "principles/hierarchy-before-decoration.json"
+    },
+    {
+      "id": "inline-validation",
+      "title": "Inline validation timing",
+      "category": "patterns",
+      "tags": [
+        "forms",
+        "validation",
+        "feedback"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "d6d462a03a91b246620e2b0209627d76d2139ba3f2604835fa2ec17c58efdd86",
+      "path": "patterns/inline-validation.json"
+    },
+    {
+      "id": "intentional-deviation",
+      "title": "Intentional deviation",
+      "category": "principles",
+      "tags": [
+        "conventions",
+        "usability",
+        "originality"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "a484c2dc106f80da6ba70d0c283b60077560b2d9d96cab529ea697fed9677b85",
+      "path": "principles/intentional-deviation.json"
+    },
+    {
+      "id": "keyboard-operable",
+      "title": "Keyboard operable",
+      "category": "accessibility",
+      "tags": [
+        "keyboard",
+        "wcag",
+        "controls"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "dfc0ac52be0c177420881176a5038ac4510e7fc49e2783aa5409732e7ccfcc5c",
+      "path": "accessibility/keyboard-operable.json"
+    },
+    {
+      "id": "mobile-thumb-zones",
+      "title": "Mobile reach and thumb zones",
+      "category": "platforms",
+      "tags": [
+        "mobile",
+        "ergonomics",
+        "navigation"
+      ],
+      "confidence": "medium",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "3bedc0606d8866825a7ae4c73457832a0e362ab09fad6547f28a98e0dd3213e9",
+      "path": "platforms/mobile-thumb-zones.json"
+    },
+    {
+      "id": "modal-restraint",
+      "title": "Modal restraint",
+      "category": "components",
+      "tags": [
+        "dialogs",
+        "overlays",
+        "focus"
+      ],
+      "confidence": "medium",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "3e810380e60c79e471ac2c650903841036b83531ae340f368c4839e3f56dc9ce",
+      "path": "components/modal-restraint.json"
+    },
+    {
+      "id": "motion-explains-change",
+      "title": "Motion explains change",
+      "category": "interaction",
+      "tags": [
+        "motion",
+        "feedback",
+        "performance"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "2d3afb0a8bc1fe1ecffb8eaaab6e2665bda85797496530b269f8232f2fa89f4c",
+      "path": "interaction/motion-explains-change.json"
+    },
+    {
+      "id": "one-organising-idea",
+      "title": "One organising idea",
+      "category": "principles",
+      "tags": [
+        "direction",
+        "coherence",
+        "originality"
+      ],
+      "confidence": "medium",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "e4123469e068547559ade4ee9c82bd9790c0d608b38417c4652bbcd87346e6e6",
+      "path": "principles/one-organising-idea.json"
+    },
+    {
+      "id": "progressive-disclosure",
+      "title": "Progressive disclosure",
+      "category": "patterns",
+      "tags": [
+        "complexity",
+        "forms",
+        "settings"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "46424cf276d59b09f4766a2e50d80c2a3f9d8beb2d2db3a9c2f18d4637c99844",
+      "path": "patterns/progressive-disclosure.json"
+    },
+    {
+      "id": "readable-measure",
+      "title": "Readable measure",
+      "category": "typography",
+      "tags": [
+        "readability",
+        "line-length",
+        "body"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "a0c6771ae77b28c69647c3be0735669fd8adc3e3bbede14300e5ac3f601c7682",
+      "path": "typography/readable-measure.json"
+    },
+    {
+      "id": "reduced-motion",
+      "title": "Reduced motion",
+      "category": "accessibility",
+      "tags": [
+        "motion",
+        "accessibility",
+        "media-query"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "161518a9d08a933fe67fb2f62aeea75f8a1215f457a9b6b375330f8ab9dec127",
+      "path": "accessibility/reduced-motion.json"
+    },
+    {
+      "id": "responsive-reflow",
+      "title": "Responsive reflow, not shrinkage",
+      "category": "layout",
+      "tags": [
+        "responsive",
+        "mobile",
+        "layout"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "d40512f3194597fbabef88f65cf9edb67e2878af7988de120b40f9a3c9d0d7c8",
+      "path": "layout/responsive-reflow.json"
+    },
+    {
+      "id": "semantic-color-roles",
+      "title": "Semantic colour roles",
+      "category": "color",
+      "tags": [
+        "tokens",
+        "semantics",
+        "theming"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "62b81670c32345e8e5ea87a31d3bb6c17e427ff4d2fa43124784cba0d4d31a15",
+      "path": "color/semantic-color-roles.json"
+    },
+    {
+      "id": "skeleton-vs-spinner",
+      "title": "Skeletons versus spinners",
+      "category": "patterns",
+      "tags": [
+        "loading",
+        "feedback",
+        "performance"
+      ],
+      "confidence": "medium",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "cb10ebe09762bab2627a6bd57289487dac896f31d06450bda86a53d0d0e40171",
+      "path": "patterns/skeleton-vs-spinner.json"
+    },
+    {
+      "id": "state-completeness",
+      "title": "State completeness",
+      "category": "interaction",
+      "tags": [
+        "states",
+        "components",
+        "quality"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "99e288763d0ec233d49e84858013fdb7cdd6563ba6cfc4bbc0d96c139342d5fa",
+      "path": "interaction/state-completeness.json"
+    },
+    {
+      "id": "table-vs-cards",
+      "title": "Tables versus cards",
+      "category": "components",
+      "tags": [
+        "tables",
+        "cards",
+        "data"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "1d0c674c7f8bed982062b6058efae5f893109087d2734a4b4139a232ca3c9955",
+      "path": "components/table-vs-cards.json"
+    },
+    {
+      "id": "tabular-numerals",
+      "title": "Tabular numerals for comparison",
+      "category": "typography",
+      "tags": [
+        "numbers",
+        "tables",
+        "data"
+      ],
+      "confidence": "medium",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "0122ce801760f436ec85b9d38bfd454efa30a1b4bb3d9cf1d6fac4419be54a28",
+      "path": "typography/tabular-numerals.json"
+    },
+    {
+      "id": "target-size",
+      "title": "Target size",
+      "category": "accessibility",
+      "tags": [
+        "touch",
+        "mobile",
+        "wcag"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "09838b918d04eed22809881d3cdb0bd4704d33a48975ec55bd565f80fcf278d3",
+      "path": "accessibility/target-size.json"
+    },
+    {
+      "id": "type-pairing-contrast",
+      "title": "Type pairing through contrast",
+      "category": "typography",
+      "tags": [
+        "pairing",
+        "identity",
+        "hierarchy"
+      ],
+      "confidence": "medium",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "a521fcac930566c52217a9f19c1acad59bb9a08c4c68a499d37e7110103cb10c",
+      "path": "typography/type-pairing-contrast.json"
+    },
+    {
+      "id": "type-scale-roles",
+      "title": "Type scale with roles",
+      "category": "typography",
+      "tags": [
+        "scale",
+        "hierarchy",
+        "tokens"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "7162613b08c3cc0b8433521304fa85ab995dfd6d9f1c2e61c8fe3e38c416e24e",
+      "path": "typography/type-scale-roles.json"
+    },
+    {
+      "id": "web-semantics-first",
+      "title": "Semantics first on the web",
+      "category": "platforms",
+      "tags": [
+        "html",
+        "semantics",
+        "accessibility"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "55cb846e3eb6145be857df26431d64935eefe74bfa31403ddf5d93b6e2afa540",
+      "path": "platforms/web-semantics-first.json"
+    },
+    {
+      "id": "whitespace-groups",
+      "title": "Whitespace groups content",
+      "category": "layout",
+      "tags": [
+        "spacing",
+        "grouping",
+        "rhythm"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "scope": "universal",
+      "project": null,
+      "checksum": "7f41b68309e022ef3ce7c3495ed4ff4524c52b5060702289755714953f188d8f",
+      "path": "layout/whitespace-groups.json"
+    }
+  ]
+}

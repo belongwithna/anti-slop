@@ -1,0 +1,32 @@
+{
+  "id": "skeleton-vs-spinner",
+  "title": "Skeletons versus spinners",
+  "category": "patterns",
+  "statement": "Use skeletons when the shape of incoming content is known and spinners when it is not, and always communicate long waits.",
+  "rationale": "Loading treatment should reduce uncertainty rather than decorate waiting.",
+  "guidance": [
+    "Match skeleton structure to the final layout to avoid shifts.",
+    "Provide progress for waits long enough to feel uncertain.",
+    "Avoid indefinite animation with no status text."
+  ],
+  "anti_patterns": [
+    "Skeletons that do not resemble the loaded content.",
+    "Full-page spinners for small localized updates."
+  ],
+  "tags": [
+    "loading",
+    "feedback",
+    "performance"
+  ],
+  "confidence": "medium",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "cb10ebe09762bab2627a6bd57289487dac896f31d06450bda86a53d0d0e40171"
+}

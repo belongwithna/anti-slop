@@ -1,0 +1,32 @@
+{
+  "id": "table-vs-cards",
+  "title": "Tables versus cards",
+  "category": "components",
+  "statement": "Use tables for comparison across consistent fields and cards for genuinely parallel, self-contained items; do not force one pattern onto all content.",
+  "rationale": "Presentation should match the comparison task, not a trend.",
+  "guidance": [
+    "Choose tables when users compare values across rows.",
+    "Choose cards when items have heterogeneous content or strong imagery.",
+    "Provide sorting, filtering, and density controls for large tables."
+  ],
+  "anti_patterns": [
+    "Pricing plans, feature lists, and testimonials all rendered as identical cards.",
+    "Dense numeric data placed in tall cards."
+  ],
+  "tags": [
+    "tables",
+    "cards",
+    "data"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "1d0c674c7f8bed982062b6058efae5f893109087d2734a4b4139a232ca3c9955"
+}

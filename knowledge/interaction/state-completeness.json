@@ -1,0 +1,32 @@
+{
+  "id": "state-completeness",
+  "title": "State completeness",
+  "category": "interaction",
+  "statement": "Every interactive component needs defined default, hover, focus, active, disabled, loading, empty, and error states where applicable.",
+  "rationale": "Missing states become production defects and accessibility failures.",
+  "guidance": [
+    "Enumerate states before implementation.",
+    "Design empty and error states as first-class screens.",
+    "Verify state transitions do not shift layout unexpectedly."
+  ],
+  "anti_patterns": [
+    "Buttons with no focus or loading state.",
+    "Lists that show nothing when empty instead of explaining why."
+  ],
+  "tags": [
+    "states",
+    "components",
+    "quality"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "99e288763d0ec233d49e84858013fdb7cdd6563ba6cfc4bbc0d96c139342d5fa"
+}

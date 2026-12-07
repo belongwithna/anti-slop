@@ -1,0 +1,37 @@
+{
+  "id": "web-semantics-first",
+  "title": "Semantics first on the web",
+  "category": "platforms",
+  "statement": "Prefer native semantic HTML elements and platform behaviour before recreating them with scripted custom widgets.",
+  "rationale": "Native elements carry keyboard, focus, and assistive behaviour for free.",
+  "guidance": [
+    "Use buttons, links, inputs, lists, and headings for their intended purposes.",
+    "Add ARIA only when native semantics cannot express the pattern.",
+    "Keep heading order and landmarks meaningful."
+  ],
+  "anti_patterns": [
+    "Divs with click handlers replacing buttons and links.",
+    "ARIA roles applied on top of incorrect native elements."
+  ],
+  "tags": [
+    "html",
+    "semantics",
+    "accessibility"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "applies_to": {
+    "platforms": [
+      "web"
+    ]
+  },
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "55cb846e3eb6145be857df26431d64935eefe74bfa31403ddf5d93b6e2afa540"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "type-scale-roles",
+  "title": "Type scale with roles",
+  "category": "typography",
+  "statement": "Use a small, consistent type scale where each size has a named role, instead of ad-hoc sizes chosen per screen.",
+  "rationale": "Role-based scales keep hierarchy stable and make new screens cheaper to design.",
+  "guidance": [
+    "Define roles such as display, heading, body, label, and caption.",
+    "Limit the scale to the roles the product actually uses.",
+    "Keep line height proportional to size and reading purpose."
+  ],
+  "anti_patterns": [
+    "Sixteen distinct font sizes across one product.",
+    "Headings sized by eye on each page."
+  ],
+  "tags": [
+    "scale",
+    "hierarchy",
+    "tokens"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "7162613b08c3cc0b8433521304fa85ab995dfd6d9f1c2e61c8fe3e38c416e24e"
+}

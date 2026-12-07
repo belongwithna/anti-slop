@@ -1,0 +1,32 @@
+{
+  "id": "tabular-numerals",
+  "title": "Tabular numerals for comparison",
+  "category": "typography",
+  "statement": "Use tabular or monospaced figures wherever numbers are compared vertically or updated in place.",
+  "rationale": "Stable digit widths make scanning and comparison faster.",
+  "guidance": [
+    "Enable tabular figures for tables, metrics, and timers.",
+    "Reserve proportional figures for prose.",
+    "Align decimal points and units consistently."
+  ],
+  "anti_patterns": [
+    "Jittering metric values as digits change.",
+    "Right-aligned numbers without consistent figure widths."
+  ],
+  "tags": [
+    "numbers",
+    "tables",
+    "data"
+  ],
+  "confidence": "medium",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "0122ce801760f436ec85b9d38bfd454efa30a1b4bb3d9cf1d6fac4419be54a28"
+}

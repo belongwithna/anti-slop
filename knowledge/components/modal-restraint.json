@@ -1,0 +1,32 @@
+{
+  "id": "modal-restraint",
+  "title": "Modal restraint",
+  "category": "components",
+  "statement": "Use modal dialogs for focused, blocking decisions, not for content that can live inline or in a side panel.",
+  "rationale": "Modals interrupt context and create focus-management obligations.",
+  "guidance": [
+    "Reserve modals for confirmation, short focused tasks, or critical interruptions.",
+    "Trap focus, restore it on close, and support Escape.",
+    "Avoid stacking modals."
+  ],
+  "anti_patterns": [
+    "Modals used for long forms or documentation.",
+    "Nested modals with unclear dismissal."
+  ],
+  "tags": [
+    "dialogs",
+    "overlays",
+    "focus"
+  ],
+  "confidence": "medium",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "3e810380e60c79e471ac2c650903841036b83531ae340f368c4839e3f56dc9ce"
+}

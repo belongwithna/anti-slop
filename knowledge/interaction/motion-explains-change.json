@@ -1,0 +1,32 @@
+{
+  "id": "motion-explains-change",
+  "title": "Motion explains change",
+  "category": "interaction",
+  "statement": "Motion should clarify what changed, where it came from, or what requires attention; decorative motion should be removable.",
+  "rationale": "Purposeful motion supports continuity; decorative motion costs attention and accessibility.",
+  "guidance": [
+    "Use short, consistent durations tied to distance and importance.",
+    "Animate state transitions, not every entrance.",
+    "Provide a reduced-motion path that preserves comprehension."
+  ],
+  "anti_patterns": [
+    "Scroll hijacking and parallax with no informational purpose.",
+    "Long entrance animations on every section."
+  ],
+  "tags": [
+    "motion",
+    "feedback",
+    "performance"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "2d3afb0a8bc1fe1ecffb8eaaab6e2665bda85797496530b269f8232f2fa89f4c"
+}

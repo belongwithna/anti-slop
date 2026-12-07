@@ -1,0 +1,32 @@
+{
+  "id": "reduced-motion",
+  "title": "Reduced motion",
+  "category": "accessibility",
+  "statement": "Respect prefers-reduced-motion by removing or replacing non-essential animation while preserving state clarity.",
+  "rationale": "Motion can trigger vestibular symptoms and distract users with attention differences.",
+  "guidance": [
+    "Provide a reduced-motion branch in CSS or the animation system.",
+    "Replace large movement with opacity or instant transitions.",
+    "Keep essential progress feedback perceivable."
+  ],
+  "anti_patterns": [
+    "Animations that ignore the media query.",
+    "Auto-playing video with no pause control."
+  ],
+  "tags": [
+    "motion",
+    "accessibility",
+    "media-query"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "161518a9d08a933fe67fb2f62aeea75f8a1215f457a9b6b375330f8ab9dec127"
+}

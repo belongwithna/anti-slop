@@ -1,0 +1,32 @@
+{
+  "id": "grid-follows-content",
+  "title": "Grid follows content",
+  "category": "layout",
+  "statement": "Choose a grid that expresses the content's relationships; do not impose a twelve-column grid where a simpler structure is clearer.",
+  "rationale": "Grids are a tool for relationships, not a brand signature.",
+  "guidance": [
+    "Start from content groups and their relative importance.",
+    "Use asymmetry only when it encodes priority.",
+    "Check how the grid reflows at each breakpoint."
+  ],
+  "anti_patterns": [
+    "Every section forced into the same three-column grid.",
+    "A twelve-column grid used for a single reading column."
+  ],
+  "tags": [
+    "grid",
+    "composition",
+    "structure"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "94aab0819418184ed5445009412df77b0209fb0ff7ae730402de04bc240789ab"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "feedback-honesty",
+  "title": "Honest feedback",
+  "category": "interaction",
+  "statement": "Feedback should reflect the actual state of the system; optimistic updates need a clear failure and recovery path.",
+  "rationale": "False confirmation damages trust and causes data loss.",
+  "guidance": [
+    "Distinguish queued, processing, succeeded, and failed states.",
+    "Make failures recoverable without losing user input.",
+    "Avoid success messages before the operation is confirmed."
+  ],
+  "anti_patterns": [
+    "Showing 'Saved' before the request completes.",
+    "Silent failures that leave stale data on screen."
+  ],
+  "tags": [
+    "feedback",
+    "trust",
+    "async"
+  ],
+  "confidence": "medium",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "a3c2e1885d1364ab11130330ac869eb86e7091ad6aa3871707fac6ece0d1c9da"
+}

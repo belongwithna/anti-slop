@@ -1,0 +1,32 @@
+{
+  "id": "whitespace-groups",
+  "title": "Whitespace groups content",
+  "category": "layout",
+  "statement": "Spacing should communicate grouping and hierarchy; uniform gaps make unrelated content look related.",
+  "rationale": "Proximity is one of the strongest grouping cues available.",
+  "guidance": [
+    "Use smaller gaps within a group and larger gaps between groups.",
+    "Derive spacing from a small scale rather than arbitrary values.",
+    "Preserve grouping when content wraps or scales."
+  ],
+  "anti_patterns": [
+    "Identical vertical gaps between every section and every field.",
+    "Cramped groups separated by decorative dividers."
+  ],
+  "tags": [
+    "spacing",
+    "grouping",
+    "rhythm"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "7f41b68309e022ef3ce7c3495ed4ff4524c52b5060702289755714953f188d8f"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "contrast-minimums",
+  "title": "Contrast minimums",
+  "category": "color",
+  "statement": "Normal text should reach at least 4.5:1 contrast and large text at least 3:1; essential non-text indicators also need 3:1.",
+  "rationale": "Contrast thresholds are a WCAG 2.2 AA requirement, not a preference.",
+  "guidance": [
+    "Check every text/background pair, including placeholders and disabled states.",
+    "Re-check contrast over gradients and images.",
+    "Do not use opacity to create muted text without verifying the result."
+  ],
+  "anti_patterns": [
+    "Light grey body text on white.",
+    "White labels on a mid-tone brand colour."
+  ],
+  "tags": [
+    "contrast",
+    "wcag",
+    "accessibility"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "ee2e7e918c62152f4c83a91d809fc33d16b2fec7054239788f22c906c380fab4"
+}

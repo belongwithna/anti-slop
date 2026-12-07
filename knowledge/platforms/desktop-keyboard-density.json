@@ -1,0 +1,37 @@
+{
+  "id": "desktop-keyboard-density",
+  "title": "Desktop keyboard and density",
+  "category": "platforms",
+  "statement": "Desktop productivity interfaces should support efficient keyboard workflows and higher information density than mobile.",
+  "rationale": "Desktop users often work for long sessions with precise input.",
+  "guidance": [
+    "Provide discoverable shortcuts for frequent actions.",
+    "Support multi-select, range selection, and fast navigation where useful.",
+    "Do not enlarge mobile controls to the point of wasting workspace."
+  ],
+  "anti_patterns": [
+    "Mobile-sized controls on a desktop data tool.",
+    "Undiscoverable shortcuts with no menu equivalent."
+  ],
+  "tags": [
+    "desktop",
+    "keyboard",
+    "density"
+  ],
+  "confidence": "medium",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "applies_to": {
+    "platforms": [
+      "desktop"
+    ]
+  },
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "9696b2a7fdf1594a05e9ead1332a2667ffb213165aabaae4d9c866718891eed5"
+}

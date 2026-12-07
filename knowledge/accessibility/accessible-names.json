@@ -1,0 +1,32 @@
+{
+  "id": "accessible-names",
+  "title": "Accessible names",
+  "category": "accessibility",
+  "statement": "Every control needs a programmatic name that matches its visible label; icon-only controls need an explicit accessible name.",
+  "rationale": "Without names, assistive users cannot identify controls.",
+  "guidance": [
+    "Prefer visible labels associated with inputs.",
+    "Give icon-only buttons an aria-label and hide decorative icons.",
+    "Keep accessible names stable when the visual label changes."
+  ],
+  "anti_patterns": [
+    "Icon-only buttons announced only as 'button'.",
+    "Placeholder text used as the only field label."
+  ],
+  "tags": [
+    "aria",
+    "labels",
+    "screen-reader"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "c6c880d0d21270a94fc78cc477cd8942239269a8ebb8d3596e46875ef65ebf37"
+}

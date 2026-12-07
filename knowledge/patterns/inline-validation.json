@@ -1,0 +1,32 @@
+{
+  "id": "inline-validation",
+  "title": "Inline validation timing",
+  "category": "patterns",
+  "statement": "Validate after the user has had a reasonable chance to finish, and never block typing with premature errors.",
+  "rationale": "Premature validation interrupts input and creates false errors.",
+  "guidance": [
+    "Validate on blur or submit for most fields.",
+    "Validate while typing only for format-critical or availability checks.",
+    "Keep messages specific and preserve input."
+  ],
+  "anti_patterns": [
+    "Errors appearing after the first character.",
+    "Validation that clears the field on failure."
+  ],
+  "tags": [
+    "forms",
+    "validation",
+    "feedback"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "d6d462a03a91b246620e2b0209627d76d2139ba3f2604835fa2ec17c58efdd86"
+}

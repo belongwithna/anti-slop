@@ -1,0 +1,32 @@
+{
+  "id": "progressive-disclosure",
+  "title": "Progressive disclosure",
+  "category": "patterns",
+  "statement": "Show the information needed for the current decision and reveal advanced options on request, without hiding required context.",
+  "rationale": "Disclosure reduces initial complexity while preserving access to power.",
+  "guidance": [
+    "Keep required fields and consequences visible.",
+    "Group advanced settings behind a clearly labelled disclosure.",
+    "Preserve state when sections are expanded or collapsed."
+  ],
+  "anti_patterns": [
+    "Every advanced option shown at once in a first-run flow.",
+    "Hiding costs or destructive consequences behind 'advanced'."
+  ],
+  "tags": [
+    "complexity",
+    "forms",
+    "settings"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "46424cf276d59b09f4766a2e50d80c2a3f9d8beb2d2db3a9c2f18d4637c99844"
+}

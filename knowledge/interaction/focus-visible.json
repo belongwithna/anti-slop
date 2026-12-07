@@ -1,0 +1,32 @@
+{
+  "id": "focus-visible",
+  "title": "Visible focus",
+  "category": "interaction",
+  "statement": "Keyboard focus must be clearly visible on every interactive element and must not be removed without an equivalent replacement.",
+  "rationale": "Keyboard users depend on focus to operate the interface.",
+  "guidance": [
+    "Style :focus-visible with sufficient contrast and area.",
+    "Keep focus order aligned with visual order.",
+    "Check focus inside modals, menus, and custom controls."
+  ],
+  "anti_patterns": [
+    "outline: none with no replacement.",
+    "Focus styles visible only on some components."
+  ],
+  "tags": [
+    "focus",
+    "keyboard",
+    "accessibility"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "761c48a17740d2b37f97b0a910eaf261efb2b06c74ce9e29a368e5e861b40e0b"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "button-hierarchy",
+  "title": "Button hierarchy",
+  "category": "components",
+  "statement": "A screen should make its primary action obvious and limit competing high-emphasis actions.",
+  "rationale": "Competing emphasis slows decisions and increases mis-clicks.",
+  "guidance": [
+    "Use one primary action per decision area.",
+    "Use secondary and tertiary treatments for alternatives.",
+    "Place destructive actions away from the primary path and require confirmation."
+  ],
+  "anti_patterns": [
+    "Three filled buttons of equal weight in one toolbar.",
+    "Destructive actions styled identically to save actions."
+  ],
+  "tags": [
+    "buttons",
+    "hierarchy",
+    "actions"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "d1e5029e04023c7b5d38dccc0234e2d4aec08a66b1e82aaa1a3d15d6305dfbfb"
+}

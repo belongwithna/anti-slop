@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://asdi.local/schema/design-dna.schema.json",
+  "title": "ASDI Design DNA Profile",
+  "description": "A structured, evidence-labelled description of a reference's design characteristics. Unknown values stay 'unknown'; never invent exact fonts, colours, dimensions, or behaviour.",
+  "type": "object",
+  "required": ["profile", "context", "identity", "typography", "color", "layout"],
+  "additionalProperties": false,
+  "properties": {
+    "profile": {
+      "type": "object",
+      "required": ["name", "source_refs", "confidence"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "kind"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "type": "string", "minLength": 1 },
+              "kind": {
+                "enum": ["screenshot", "image", "moodboard", "url", "text", "code", "design-file"]
+              },
+              "title": { "type": "string" },
+              "url": { "type": "string", "pattern": "^https?://" },
+              "accessed": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+              "attribution": { "type": "string" },
+              "license": { "type": "string" }
+            }
+          }
+        },
+        "confidence": { "enum": ["low", "medium", "high"] },
+        "evidence_notes": { "type": "array", "items": { "type": "string" } },
+        "created": { "type": "string" },
+        "updated": { "type": "string" }
+      }
+    },
+    "context": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "product_type": { "type": "string" },
+        "platform": { "enum": ["web", "mobile", "desktop", "multi-platform", "unknown"] },
+        "audience": { "type": "string" },
+        "primary_task": { "type": "string" },
+        "industry": { "type": "string" }
+      }
+    },
+    "identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mood": { "type": "array", "items": { "type": "string" } },
+        "personality": { "type": "array", "items": { "type": "string" } },
+        "positioning": { "type": "string" }
+      }
+    },
+    "typography": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "heading_role": { "type": "string" },
+        "body_role": { "type": "string" },
+        "hierarchy": { "type": "string" },
+        "density": { "type": "string" },
+        "exact_fonts": { "type": "array", "items": { "type": "string" } },
+        "scale_notes": { "type": "string" },
+        "evidence": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "color": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "background_roles": { "type": "array", "items": { "type": "string" } },
+        "surface_roles": { "type": "array", "items": { "type": "string" } },
+        "text_roles": { "type": "array", "items": { "type": "string" } },
+        "accent_roles": { "type": "array", "items": { "type": "string" } },
+        "estimated_values": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["role", "value", "confidence"],
+            "additionalProperties": false,
+            "properties": {
+              "role": { "type": "string" },
+              "value": { "type": "string" },
+              "confidence": { "enum": ["low", "medium", "high"] },
+              "evidence": { "type": "string" }
+            }
+          }
+        },
+        "contrast_notes": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "layout": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "composition": { "type": "string" },
+        "grid": { "type": "string" },
+        "density": { "type": "string" },
+        "whitespace": { "type": "string" },
+        "alignment": { "type": "string" },
+        "sections": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "imagery": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "art_direction": { "type": "string" },
+        "crop": { "type": "string" },
+        "texture": { "type": "string" },
+        "iconography": { "type": "string" },
+        "subject_matter": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "components": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "navigation": { "type": "string" },
+        "actions": { "type": "string" },
+        "forms": { "type": "string" },
+        "data_display": { "type": "string" },
+        "feedback": { "type": "string" },
+        "observed": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "interaction": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "observed_patterns": { "type": "array", "items": { "type": "string" } },
+        "inferred_patterns": { "type": "array", "items": { "type": "string" } },
+        "motion": { "type": "string" }
+      }
+    },
+    "responsive": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "evidence": { "type": "string" },
+        "observations": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "accessibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "observations": { "type": "array", "items": { "type": "string" } },
+        "risks": { "type": "array", "items": { "type": "string" } },
+        "checked": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "principles_to_adapt": { "type": "array", "items": { "type": "string" } },
+    "elements_to_avoid": { "type": "array", "items": { "type": "string" } },
+    "uncertainties": { "type": "array", "items": { "type": "string" } },
+    "observations": {
+      "type": "array",
+      "description": "Raw, attributable observations. Each maps to a dotted field path.",
+      "items": {
+        "type": "object",
+        "required": ["path", "value", "evidence_type", "source_id"],
+        "additionalProperties": false,
+        "properties": {
+          "path": { "type": "string" },
+          "value": {},
+          "evidence_type": { "enum": ["observed", "inferred", "stated"] },
+          "source_id": { "type": "string" },
+          "confidence": { "enum": ["low", "medium", "high"] },
+          "note": { "type": "string" }
+        }
+      }
+    }
+  }
+}

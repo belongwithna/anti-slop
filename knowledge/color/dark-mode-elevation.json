@@ -1,0 +1,32 @@
+{
+  "id": "dark-mode-elevation",
+  "title": "Dark-mode elevation",
+  "category": "color",
+  "statement": "Dark themes usually need lighter surfaces and borders, not stronger shadows, to express elevation.",
+  "rationale": "Shadows lose contrast on dark backgrounds; lightness becomes the stronger cue.",
+  "guidance": [
+    "Raise surface lightness as elevation increases.",
+    "Use borders or subtle outlines where shadows disappear.",
+    "Re-verify contrast and image treatment in both themes."
+  ],
+  "anti_patterns": [
+    "Copying light-mode shadows into a dark theme.",
+    "Pure black backgrounds with pure white text everywhere."
+  ],
+  "tags": [
+    "dark-mode",
+    "elevation",
+    "theming"
+  ],
+  "confidence": "medium",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "24c65e98727d0ec8768a86ec6b340b8e7a9ffe48019ff868fe3db21ec5ed4a45"
+}

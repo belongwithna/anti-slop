@@ -1,0 +1,37 @@
+{
+  "id": "mobile-thumb-zones",
+  "title": "Mobile reach and thumb zones",
+  "category": "platforms",
+  "statement": "Primary mobile actions should sit within comfortable reach, while destructive or rare actions can require more deliberate movement.",
+  "rationale": "Reachability affects speed and error rates on phones.",
+  "guidance": [
+    "Place frequent actions near the bottom reachable area.",
+    "Keep top-area controls limited to context and navigation.",
+    "Verify one-handed use on large devices."
+  ],
+  "anti_patterns": [
+    "Critical actions placed only in the top-right corner.",
+    "Bottom bars crowded with equal-weight actions."
+  ],
+  "tags": [
+    "mobile",
+    "ergonomics",
+    "navigation"
+  ],
+  "confidence": "medium",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "applies_to": {
+    "platforms": [
+      "mobile"
+    ]
+  },
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "3bedc0606d8866825a7ae4c73457832a0e362ab09fad6547f28a98e0dd3213e9"
+}

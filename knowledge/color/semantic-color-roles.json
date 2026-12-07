@@ -1,0 +1,32 @@
+{
+  "id": "semantic-color-roles",
+  "title": "Semantic colour roles",
+  "category": "color",
+  "statement": "Define colour by role (background, surface, text, border, accent, state) rather than by raw hue names used ad hoc.",
+  "rationale": "Semantic roles make theming, dark mode, and consistency tractable.",
+  "guidance": [
+    "Name tokens by purpose, not appearance.",
+    "Map components to roles so themes can change without rewriting components.",
+    "Keep raw palette values separate from semantic roles."
+  ],
+  "anti_patterns": [
+    "Components referencing specific hex values directly.",
+    "A 'blue' token reused for links, primary buttons, and informational banners."
+  ],
+  "tags": [
+    "tokens",
+    "semantics",
+    "theming"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "62b81670c32345e8e5ea87a31d3bb6c17e427ff4d2fa43124784cba0d4d31a15"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "target-size",
+  "title": "Target size",
+  "category": "accessibility",
+  "statement": "Interactive targets should be at least 24 by 24 CSS pixels for WCAG 2.2 AA, with 44 by 44 recommended for touch by platform guidelines.",
+  "rationale": "Small or crowded targets cause mis-taps and exclude users with motor impairments.",
+  "guidance": [
+    "Increase the hit area even when the visual control stays small.",
+    "Separate adjacent destructive and primary actions.",
+    "Verify targets at the smallest supported viewport."
+  ],
+  "anti_patterns": [
+    "Tiny icon buttons packed into a toolbar on mobile.",
+    "Close buttons that overlap adjacent controls."
+  ],
+  "tags": [
+    "touch",
+    "mobile",
+    "wcag"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "applies_to": {
+    "platforms": [
+      "mobile",
+      "web",
+      "multi-platform"
+    ]
+  },
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "09838b918d04eed22809881d3cdb0bd4704d33a48975ec55bd565f80fcf278d3"
+}

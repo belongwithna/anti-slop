@@ -1,0 +1,39 @@
+{
+  "id": "fintech-trust-density",
+  "title": "Fintech trust and density",
+  "category": "industries",
+  "statement": "Financial interfaces need precise values, clear timestamps, and explicit state, with density tuned to frequent expert use.",
+  "rationale": "Trust depends on precision and predictable state reporting.",
+  "guidance": [
+    "Align monetary values and show currency and sign consistently.",
+    "Make pending versus settled states explicit.",
+    "Provide audit-friendly detail without hiding the primary balance."
+  ],
+  "anti_patterns": [
+    "Rounding values without indicating approximation.",
+    "Ambiguous pending transactions."
+  ],
+  "tags": [
+    "fintech",
+    "trust",
+    "data"
+  ],
+  "confidence": "medium",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "applies_to": {
+    "product_types": [
+      "fintech",
+      "banking",
+      "finance"
+    ]
+  },
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "1dd7851cd641043faf035ba2e5a0c9a8c2ad7b5575e82257c93837803ba149e1"
+}

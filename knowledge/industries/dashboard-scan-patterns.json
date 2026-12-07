@@ -1,0 +1,39 @@
+{
+  "id": "dashboard-scan-patterns",
+  "title": "Dashboard scan patterns",
+  "category": "industries",
+  "statement": "Operational dashboards should optimise for scanning exceptions and trends before exhaustive detail.",
+  "rationale": "Dashboards are used repeatedly and briefly; scan speed dominates.",
+  "guidance": [
+    "Lead with the few metrics that trigger decisions.",
+    "Show comparison context (target, previous period, threshold).",
+    "Make drill-down predictable and preserve filters."
+  ],
+  "anti_patterns": [
+    "Walls of equally weighted charts.",
+    "Decorative gauges with no decision threshold."
+  ],
+  "tags": [
+    "dashboard",
+    "analytics",
+    "data"
+  ],
+  "confidence": "medium",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "applies_to": {
+    "product_types": [
+      "dashboard",
+      "analytics",
+      "saas"
+    ]
+  },
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "4cdf42403fa15bebce2a7b3d834b626a9ef819e8705d13953c09da923fbf8d80"
+}

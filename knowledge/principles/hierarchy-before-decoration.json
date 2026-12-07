@@ -1,0 +1,32 @@
+{
+  "id": "hierarchy-before-decoration",
+  "title": "Hierarchy before decoration",
+  "category": "principles",
+  "statement": "Establish information hierarchy through structure, type, and spacing before adding colour, imagery, or decoration.",
+  "rationale": "Decoration cannot repair an unclear content model; it usually amplifies the confusion.",
+  "guidance": [
+    "Rank content by task importance before styling.",
+    "Use size, weight, position, and whitespace to express that ranking.",
+    "Add decoration only where it reinforces hierarchy or brand."
+  ],
+  "anti_patterns": [
+    "Gradient backgrounds used to compensate for a flat content structure.",
+    "Every section styled as an equally weighted card."
+  ],
+  "tags": [
+    "hierarchy",
+    "composition",
+    "process"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "b96caa76cd2fe9c6a65e34fecc0a1a78501ac735b796afc8438631ae4e298941"
+}

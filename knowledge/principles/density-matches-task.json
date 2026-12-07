@@ -1,0 +1,32 @@
+{
+  "id": "density-matches-task",
+  "title": "Density matches the task",
+  "category": "principles",
+  "statement": "Information density should follow task frequency, expertise, and decision speed rather than a default aesthetic preference.",
+  "rationale": "Density is a usability decision, not a brand style.",
+  "guidance": [
+    "Use higher density for expert, repeated, comparison-heavy work.",
+    "Use lower density for infrequent, persuasive, or emotionally sensitive contexts.",
+    "Check that density survives zoom and smaller viewports."
+  ],
+  "anti_patterns": [
+    "Marketing spacing applied to an operational data table.",
+    "Dense enterprise layouts used for a first-time consumer onboarding flow."
+  ],
+  "tags": [
+    "density",
+    "context",
+    "layout"
+  ],
+  "confidence": "high",
+  "provenance": {
+    "source_type": "bundled",
+    "title": "ASDI bundled design knowledge"
+  },
+  "scope": "universal",
+  "project": null,
+  "status": "active",
+  "created": "2026-12-07T00:23:32+00:00",
+  "updated": "2026-12-07T00:23:32+00:00",
+  "checksum": "79a374edf176358723403dfd6ad64cd277c0246ce0be048c28c6fc681a05651b"
+}
