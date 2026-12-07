@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anti-Slop Design Intelligence"
+  short_description: "Create, audit, and systematize intentional, distinctive UI"
+  default_prompt: "Use ASDI to inspect the product context and any references, select the right workflow, define a distinctive and accessible design direction, implement or audit it, and validate the result with evidence. Do not simulate vision, browser, terminal, or rendering capabilities that the environment does not provide."
