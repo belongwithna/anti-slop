@@ -1,0 +1,217 @@
+{
+  "$schema": "https://asdi.local/schema/benchmark-scenarios.schema.json",
+  "version": "2.0",
+  "description": "Benchmark scenarios for checking that ASDI produces contextually distinct directions rather than one repeated template. Each scenario states what a good direction must consider and which traps to avoid.",
+  "scenarios": [
+    {
+      "id": "saas-dashboard",
+      "name": "B2B SaaS operations dashboard",
+      "product_type": "saas",
+      "platform": "web",
+      "brief": "A dashboard for support team leads who monitor queue health, SLA breaches, and agent workload during an eight-hour shift.",
+      "must_consider": [
+        "exception-first scanning and threshold states",
+        "comparison context for every metric",
+        "density suitable for repeated expert use",
+        "filter persistence and drill-down predictability",
+        "keyboard navigation for high-frequency actions"
+      ],
+      "traps": [
+        "marketing hero above the operational data",
+        "walls of equally weighted charts",
+        "decorative gauges with no decision threshold",
+        "card grids for tabular comparison"
+      ],
+      "evaluation_focus": ["visual_hierarchy", "context_relevance", "layout_composition"]
+    },
+    {
+      "id": "ecommerce-storefront",
+      "name": "Independent homeware storefront",
+      "product_type": "ecommerce",
+      "platform": "web",
+      "brief": "A storefront for a small furniture maker selling twelve made-to-order pieces with long lead times and material choices.",
+      "must_consider": [
+        "product photography and material detail",
+        "lead time and made-to-order expectations",
+        "comparison between few, high-consideration products",
+        "mobile browsing and thumb reach",
+        "trust signals tied to real craftsmanship"
+      ],
+      "traps": [
+        "fake urgency countdowns",
+        "unattributed review quotes",
+        "generic three-card feature grid",
+        "identical card treatment for products and editorial content"
+      ],
+      "evaluation_focus": ["visual_identity", "context_relevance", "typography"]
+    },
+    {
+      "id": "designer-portfolio",
+      "name": "Product designer portfolio",
+      "product_type": "portfolio",
+      "platform": "web",
+      "brief": "A portfolio for a product designer with three deep case studies, aimed at hiring managers who scan quickly.",
+      "must_consider": [
+        "case-study narrative and outcome evidence",
+        "typographic identity that reflects the designer's practice",
+        "fast scanning to the work, not a long preamble",
+        "image art direction and cropping",
+        "contact path without a generic contact form wall"
+      ],
+      "traps": [
+        "full-screen hero with no work visible",
+        "template case-study grid with identical thumbnails",
+        "unsupported outcome statistics",
+        "animation that delays access to work"
+      ],
+      "evaluation_focus": ["visual_identity", "visual_hierarchy", "typography"]
+    },
+    {
+      "id": "developer-docs",
+      "name": "Developer documentation portal",
+      "product_type": "documentation",
+      "platform": "web",
+      "brief": "Documentation for an API used daily by backend engineers, with quick starts, reference pages, and migration guides.",
+      "must_consider": [
+        "search and in-page navigation",
+        "code readability, copy affordances, and language tabs",
+        "version and deprecation visibility",
+        "deep-linkable sections and stable anchors",
+        "low-JavaScript reading path and print/export"
+      ],
+      "traps": [
+        "marketing gradients around technical content",
+        "hidden navigation behind hover-only menus",
+        "code blocks that overflow on mobile",
+        "decorative cards instead of structured reference tables"
+      ],
+      "evaluation_focus": ["usability_accessibility", "layout_composition", "consistency"]
+    },
+    {
+      "id": "mobile-banking",
+      "name": "Mobile banking transfer flow",
+      "product_type": "fintech",
+      "platform": "mobile",
+      "brief": "A transfer flow for retail banking customers moving money between accounts and to saved payees.",
+      "must_consider": [
+        "precise amounts, currency, and fee disclosure",
+        "confirmation and receipt states",
+        "error recovery without losing entered data",
+        "thumb reach and large touch targets",
+        "security cues that do not imitate dark patterns"
+      ],
+      "traps": [
+        "colour-only status indicators",
+        "rounded card stack with no transactional hierarchy",
+        "success shown before confirmation",
+        "desktop layout squeezed into a phone"
+      ],
+      "evaluation_focus": ["usability_accessibility", "interaction_quality", "context_relevance"]
+    },
+    {
+      "id": "desktop-productivity",
+      "name": "Desktop writing and research tool",
+      "product_type": "productivity",
+      "platform": "desktop",
+      "brief": "A desktop app for long-form writers that combines a document editor, source notes, and an outline panel.",
+      "must_consider": [
+        "multi-pane layout with resizable regions",
+        "keyboard-first command access and shortcuts",
+        "density without cramped reading",
+        "focus management across panes",
+        "offline and sync states"
+      ],
+      "traps": [
+        "mobile-sized controls in a desktop workspace",
+        "permanent modal onboarding",
+        "decorative motion during typing",
+        "hidden save state with no offline indication"
+      ],
+      "evaluation_focus": ["layout_composition", "interaction_quality", "usability_accessibility"]
+    },
+    {
+      "id": "healthcare-triage",
+      "name": "Clinic triage console",
+      "product_type": "healthcare",
+      "platform": "desktop",
+      "brief": "A triage console used by nurses to record symptoms, vitals, and urgency for walk-in patients.",
+      "must_consider": [
+        "unambiguous labels and units",
+        "error prevention for irreversible actions",
+        "high-contrast, low-glare reading in clinical lighting",
+        "fast keyboard entry and review",
+        "clear separation of measured facts and notes"
+      ],
+      "traps": [
+        "low-contrast aesthetic styling",
+        "ambiguous abbreviations and units",
+        "colour-only urgency coding",
+        "playful illustration competing with clinical data"
+      ],
+      "evaluation_focus": ["usability_accessibility", "context_relevance", "visual_hierarchy"]
+    },
+    {
+      "id": "creative-agency",
+      "name": "Creative agency site",
+      "product_type": "agency",
+      "platform": "web",
+      "brief": "A site for a small brand studio with four project stories and a strong editorial point of view.",
+      "must_consider": [
+        "a distinctive editorial composition tied to the studio's practice",
+        "project storytelling with real outcomes",
+        "typography as the primary identity carrier",
+        "restrained motion that supports narrative",
+        "clear enquiry path"
+      ],
+      "traps": [
+        "generic hero, logo strip, three services, testimonials, FAQ",
+        "glass cards and gradient blobs as the whole identity",
+        "awards or client names presented without permission",
+        "cursor effects that obstruct reading"
+      ],
+      "evaluation_focus": ["visual_identity", "typography", "layout_composition"]
+    },
+    {
+      "id": "education-platform",
+      "name": "Adult learning platform",
+      "product_type": "education",
+      "platform": "multi-platform",
+      "brief": "A platform for adults learning a trade part-time, with lessons, practice tasks, and progress tracking.",
+      "must_consider": [
+        "progress that reflects real mastery, not vanity metrics",
+        "interruption-friendly sessions and resume points",
+        "accessible video and reading alternatives",
+        "motivation without manipulative streaks",
+        "mobile practice plus desktop study"
+      ],
+      "traps": [
+        "fake leaderboard pressure",
+        "badges without meaning",
+        "long unskippable video",
+        "identical card grid for lessons, progress, and community"
+      ],
+      "evaluation_focus": ["context_relevance", "interaction_quality", "usability_accessibility"]
+    },
+    {
+      "id": "analytics-dashboard",
+      "name": "Product analytics workspace",
+      "product_type": "analytics",
+      "platform": "web",
+      "brief": "A workspace where product managers build funnels, compare cohorts, and annotate findings for a weekly review.",
+      "must_consider": [
+        "query state clarity and reproducibility",
+        "comparison and annotation as first-class actions",
+        "chart types matched to the question",
+        "dense tables with sorting and export",
+        "empty and partial-data states"
+      ],
+      "traps": [
+        "decorative dashboard cards with no query context",
+        "pie charts for multi-category comparison",
+        "colour-only cohort encoding",
+        "filters that reset on navigation"
+      ],
+      "evaluation_focus": ["layout_composition", "context_relevance", "visual_hierarchy"]
+    }
+  ]
+}
