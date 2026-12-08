@@ -5,7 +5,7 @@
 Place the package at:
 
 ```text
-.claude/skills/anti-slop-design-intelligence/
+.claude/skills/anti-slop
 ```
 
 Keep the whole directory: `SKILL.md`, `../references/`, `../knowledge/`, `../scripts/`,
@@ -18,7 +18,7 @@ path, copy the directory there and point Claude at `SKILL.md`.
 Ask Claude to use the skill:
 
 ```text
-Use the anti-slop-design-intelligence skill to audit this page.
+Use the anti-slop skill to audit this page.
 ```
 
 Or reference the file explicitly:
