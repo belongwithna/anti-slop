@@ -7,7 +7,7 @@ the project and load `SKILL.md` explicitly. The package is self-contained; do
 not copy only the top-level Markdown file.
 
 ```text
-.opencode/skills/anti-slop-design-intelligence/
+.opencode/skills/anti-slop
 ```
 
 The exact directory is configuration-dependent. If OpenCode's skill loader is
@@ -16,13 +16,13 @@ not configured, ask the agent to read `SKILL.md` and the referenced files.
 ## Load
 
 ```text
-Use the anti-slop-design-intelligence skill for this redesign.
+Use the anti-slop skill for this redesign.
 ```
 
 or:
 
 ```text
-Read .opencode/skills/anti-slop-design-intelligence/SKILL.md and follow it.
+Read .opencode/skills/anti-slop/SKILL.md and follow it.
 ```
 
 ## Capabilities
