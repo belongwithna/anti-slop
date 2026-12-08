@@ -95,9 +95,13 @@ The following screenshots come from a small experiment using the same **Retro Pi
 
 Both versions were asked to build a portfolio for the same fictional developer, with the same content, color palette, page sections, technical stack, and functional requirements. The intended variable was whether the Anti-Slop skill was used.
 
-| Without Anti-Slop | With Anti-Slop |
-|---|---|
-| ![Portfolio generated without Anti-Slop](docs/images/without.jpeg) | ![Portfolio generated with Anti-Slop](docs/images/with.jpeg) |
+### Without Anti-Slop
+
+![Portfolio generated without Anti-Slop](docs/images/without.jpeg)
+
+### With Anti-Slop
+
+![Portfolio generated with Anti-Slop](docs/images/with.jpeg)
 
 ### What this comparison is intended to show
 
@@ -107,6 +111,10 @@ The experiment is intended to explore whether a structured design-intelligence w
 - Use of typography, spacing, and color.
 - The relationship between the visual theme and interface usability.
 - The amount and purpose of decorative detail.
+
+**Interpretation note:** The screenshot attribution reflects the experiment's working labels. Visual appearance alone cannot prove that an agent successfully loaded or followed the skill. The results are illustrative examples, not a controlled benchmark or a claim that Anti-Slop always produces a better design.
+
+For a fair comparison, keep the model, agent configuration, project brief, available assets, and testing conditions consistent. Record whether the skill was actually loaded and retain the agent's execution report.
 
 **Interpretation note:** The screenshot attribution reflects the experiment's working labels. Visual appearance alone cannot prove that an agent successfully loaded or followed the skill. The results are illustrative examples, not a controlled benchmark or a claim that Anti-Slop always produces a better design.
 
