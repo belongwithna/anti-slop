@@ -97,7 +97,7 @@ Both versions were asked to build a portfolio for the same fictional developer, 
 
 | Without Anti-Slop | With Anti-Slop |
 |---|---|
-| ![Portfolio generated without Anti-Slop](docs/assets/images/without.jpeg) | ![Portfolio generated with Anti-Slop](docs/assets/images/with.jpeg) |
+| ![Portfolio generated without Anti-Slop](docs/images/without.jpeg) | ![Portfolio generated with Anti-Slop](docs/images/with.jpeg) |
 
 ### What this comparison is intended to show
 
