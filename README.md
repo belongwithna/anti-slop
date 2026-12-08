@@ -157,10 +157,10 @@ anti-slop/
 ├── agents/
 ├── references/
 ├── docs/
-│   └── assets/
-│       └── anti-slop-comparison/
-│           ├── without-anti-slop.webp
-│           └── with-anti-slop.webp
+│   └── images/
+│        ├── without.jpeg
+│        └── with.jpeg
+│     
 ├── scripts/
 │   ├── asdi.py
 │   └── asdi/
