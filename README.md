@@ -89,6 +89,29 @@ Dynamic research depends on browser or search capabilities supplied by the host 
 - Reference permission handling.
 - Privacy-aware project memory.
 
+## Visual A/B Comparison
+
+The following screenshots come from a small experiment using the same **Retro Pixel / Digital Nostalgia** portfolio brief.
+
+Both versions were asked to build a portfolio for the same fictional developer, with the same content, color palette, page sections, technical stack, and functional requirements. The intended variable was whether the Anti-Slop skill was used.
+
+| Without Anti-Slop | With Anti-Slop |
+|---|---|
+| ![Portfolio generated without Anti-Slop](docs/assets/images/without.jpeg) | ![Portfolio generated with Anti-Slop](docs/assets/images/with.jpeg) |
+
+### What this comparison is intended to show
+
+The experiment is intended to explore whether a structured design-intelligence workflow can influence:
+- Visual hierarchy and page composition.
+- Consistency between sections.
+- Use of typography, spacing, and color.
+- The relationship between the visual theme and interface usability.
+- The amount and purpose of decorative detail.
+
+**Interpretation note:** The screenshot attribution reflects the experiment's working labels. Visual appearance alone cannot prove that an agent successfully loaded or followed the skill. The results are illustrative examples, not a controlled benchmark or a claim that Anti-Slop always produces a better design.
+
+For a fair comparison, keep the model, agent configuration, project brief, available assets, and testing conditions consistent. Record whether the skill was actually loaded and retain the agent's execution report.
+
 ## Workflows
 
 Anti-Slop provides 14 workflows.
@@ -126,6 +149,10 @@ anti-slop/
 ├── agents/
 ├── references/
 ├── docs/
+│   └── assets/
+│       └── anti-slop-comparison/
+│           ├── without-anti-slop.webp
+│           └── with-anti-slop.webp
 ├── scripts/
 │   ├── asdi.py
 │   └── asdi/
