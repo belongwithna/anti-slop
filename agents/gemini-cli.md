@@ -10,7 +10,7 @@ knowledge, schemas, and scripts are required.
 Example project layout:
 
 ```text
-tools/anti-slop-design-intelligence/
+tools/anti-slop/
   SKILL.md
   references/
   knowledge/
@@ -22,7 +22,7 @@ tools/anti-slop-design-intelligence/
 ## Load
 
 ```text
-Read tools/anti-slop-design-intelligence/SKILL.md and follow it for this task.
+Read tools/anti-slop/SKILL.md and follow it for this task.
 ```
 
 If your Gemini CLI build supports extensions or custom skills, register the
