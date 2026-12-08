@@ -8,7 +8,7 @@ skill integration.
 Copy the entire package into the project or a readable tools directory:
 
 ```text
-tools/anti-slop-design-intelligence/
+tools/anti-slop
 ```
 
 ## Load
@@ -17,7 +17,7 @@ Provide the agent with `SKILL.md` and tell it to follow the skill. When the task
 needs detail, ask it to read the relevant file under `../references/`.
 
 ```text
-Read tools/anti-slop-design-intelligence/SKILL.md.
+Read tools/anti-slop/SKILL.md.
 Follow it for this task. Load only the references it names.
 ```
 
