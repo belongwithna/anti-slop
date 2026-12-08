@@ -28,7 +28,7 @@ Copy the whole directory into the skill location used by your host:
 | --- | --- |
 | Codex / OpenAI agents | `.agents/skills/anti-slop` |
 | Claude Code | `.claude/skills/anti-slop` |
-| OpenCode | a configured skills directory, or load `SKILL.md` explicitly |
+| OpenCode | `.config/opencode/skills/anti-slop` |
 | Gemini CLI | a configured extension/skill directory, or load `SKILL.md` |
 | Other | any directory the agent can read; point it at `SKILL.md` |
 
