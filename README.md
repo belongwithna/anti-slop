@@ -194,7 +194,7 @@ Copy the complete repository directory into the skill location supported by your
 |---|---|
 | Codex / OpenAI agents | `.agents/skills/anti-slop` |
 | Claude Code | `.claude/skills/anti-slop` |
-| OpenCode | Configured skills directory or explicit `SKILL.md` loading |
+| OpenCode | `.config/opencode/skills/anti-slop` |
 | Gemini CLI | Configured extension/skill directory or explicit `SKILL.md` loading |
 | Other agents | Any location the agent can access |
 
